@@ -1,0 +1,103 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.mission53.app
+Application UI orientation: Portrait
+Application, pid: 88276, label: 'Mission 53'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             NavigationBar, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Command Center', hitPoint: {201.0, 89.0}
+              StaticText, {{131.0, 73.7}, {140.0, 20.7}}, label: 'Command Center', hitPoint: {201.0, 84.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 ScrollView, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 156.0}}, hitPoint: {201.0, 78.0}
+                   Other, {{0.0, 741.0}, {402.0, 133.0}}, hitPoint: {201.0, 807.5}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 741.0}, {402.0, 133.0}}, hitPoint: {201.0, 807.5}
+                  Other, {{0.0, 116.0}, {402.0, 925.7}}, hitPoint: {201.0, 495.0}
+                   Image, {{21.3, 138.7}, {36.0, 43.7}}, identifier: 'shield.lefthalf.filled', label: 'Shield With The Left Half Filled', hitPoint: {39.3, 160.5}
+                   StaticText, {{70.7, 132.0}, {210.3, 40.7}}, label: 'MISSION 53', hitPoint: {175.8, 152.3}
+                   StaticText, {{70.7, 174.7}, {175.7, 14.3}}, label: 'Strength. Discipline. Longevity.', hitPoint: {158.5, 181.8}
+                   StaticText, {{34.0, 223.0}, {140.3, 14.3}}, label: '28-DAY CONDITIONING', hitPoint: {104.2, 230.2}
+                   StaticText, {{34.0, 249.3}, {85.7, 40.7}}, label: 'Day 1', hitPoint: {76.8, 269.7}
+                   StaticText, {{267.0, 265.3}, {101.0, 20.3}}, label: '0 / 28 logged', hitPoint: {317.5, 275.5}
+                   ProgressIndicator, {{34.0, 302.0}, {334.0, 4.0}}, value: 0%, hitPoint: {201.0, 304.0}
+                    ProgressIndicator, {{34.0, 292.0}, {334.0, 24.0}}, value: 0%, hitPoint: {201.0, 304.0}
+                   StaticText, {{34.0, 318.0}, {142.0, 14.3}}, label: 'PHASE 1  •  BOOT CAMP', hitPoint: {105.0, 325.2}
+                   StaticText, {{34.0, 344.3}, {217.7, 26.3}}, label: 'Upper-body strength', hitPoint: {142.8, 357.5}
+                   StaticText, {{34.0, 382.7}, {163.7, 20.3}}, label: 'Controlled movement', hitPoint: {115.8, 392.8}
+                   StaticText, {{34.0, 415.0}, {328.3, 40.3}}, label: 'Review clearance and exercise restrictions in Profile first.', hitPoint: {198.2, 435.2}
+                   Button, {{34.0, 467.3}, {106.7, 20.3}}, label: 'Review profile', hitPoint: {87.3, 477.5}
+                   Button, {{34.0, 499.7}, {184.7, 20.3}}, label: 'Open mission to log rest', hitPoint: {126.3, 509.8}
+                   StaticText, {{16.0, 554.3}, {116.7, 114.3}}, label: '0, Completed', Selected, hitPoint: {74.3, 611.5}
+                    Image, {{35.3, 573.7}, {17.0, 17.0}}, identifier: 'checkmark.circle', label: 'Selected', Selected, hitPoint: {43.8, 582.2}
+                    StaticText, {{34.0, 604.0}, {11.0, 20.3}}, label: '0', hitPoint: {39.5, 614.2}
+                    StaticText, {{34.0, 636.3}, {62.0, 14.3}}, label: 'Completed', hitPoint: {65.0, 643.5}
+                   StaticText, {{142.7, 554.0}, {116.7, 115.0}}, label: '180.0 lb, Weight', hitPoint: {201.0, 611.5}
+                    Image, {{162.3, 573.3}, {17.3, 17.7}}, identifier: 'scalemass', label: 'Scale For Weighing Mass', hitPoint: {171.0, 582.2}
+                    StaticText, {{160.7, 604.3}, {63.3, 20.3}}, label: '180.0 lb', hitPoint: {192.3, 614.5}
+                    StaticText, {{160.7, 636.7}, {39.7, 14.3}}, label: 'Weight', hitPoint: {180.5, 643.8}
+                   StaticText, {{269.3, 554.3}, {116.7, 114.3}}, label: '—, Body fat', hitPoint: {327.7, 611.5}
+                    Image, {{288.7, 573.7}, {17.0, 17.0}}, identifier: 'chart.pie', label: 'Chart Pie', hitPoint: {297.2, 582.2}
+                    StaticText, {{287.3, 604.0}, {15.0, 20.3}}, label: '—', hitPoint: {294.8, 614.2}
+                    StaticText, {{287.3, 636.3}, {47.7, 14.3}}, label: 'Body fat', hitPoint: {311.2, 643.5}
+                   StaticText, {{36.0, 703.0}, {115.7, 20.3}}, label: 'Train safely', hitPoint: {93.8, 713.2}
+                   StaticText, {{34.0, 735.3}, {309.0, 105.7}}, label: 'Follow your clinician’s limits. Start easy, breathe normally and use stable support. Stop for new or worsening joint or radiating nerve pain. If you have chest pressure, fainting or severe or unusual breathlessness, stop and seek emergency medical help.', hitPoint: {188.5, 788.2}
+                  Other, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {384.0, 453.5}
+                   Other, {{396.0, 119.0}, {3.0, 520.0}}, hitPoint: {397.5, 379.0}
+                  Other, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {384.0, 453.5}
+                   Other, {{396.0, 119.0}, {3.0, 520.0}}, hitPoint: {397.5, 379.0}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          TabBar, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar', hitPoint: {201.0, 832.5}
+           Other, {{21.0, 791.0}, {360.0, 62.0}}, hitPoint: {201.0, 822.0}
+            Other, {{21.0, 791.0}, {84.2, 54.0}}, hitPoint: {63.1, 818.0}
+            Other, {{21.0, 791.0}, {360.0, 62.0}}, hitPoint: {201.0, 822.0}
+             Button, {{25.0, 795.0}, {84.2, 54.0}}, identifier: 'shield', label: 'Mission', Selected, hitPoint: {67.1, 822.0}
+              Image, {{54.7, 801.7}, {24.7, 26.7}}, identifier: 'shield.fill', label: 'Shield', hitPoint: {67.0, 815.0}
+             Button, {{89.2, 795.0}, {87.0, 54.0}}, identifier: 'calendar', label: 'Calendar', hitPoint: {132.7, 822.0}
+              Image, {{118.2, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar', hitPoint: {132.7, 814.8}
+             Button, {{156.1, 795.0}, {90.1, 54.0}}, identifier: 'figure.strengthtraining.traditional', label: 'Exercises', hitPoint: {201.2, 822.0}
+              Image, {{184.8, 799.0}, {33.0, 31.7}}, identifier: 'figure.strengthtraining.traditional', label: 'Figure doing traditional strength training', hitPoint: {201.3, 814.8}
+             Button, {{226.3, 795.0}, {86.6, 54.0}}, identifier: 'chart.xyaxis.line', label: 'Progress', hitPoint: {269.5, 822.0}
+              Image, {{254.3, 802.0}, {30.7, 25.7}}, identifier: 'chart.xyaxis.line', label: 'XY axis with a trend line', hitPoint: {269.6, 814.8}
+             Button, {{292.8, 795.0}, {84.2, 54.0}}, identifier: 'person.crop.circle', label: 'Profile', hitPoint: {334.9, 822.0}
+              Image, {{321.2, 801.3}, {27.3, 27.3}}, identifier: 'person.crop.circle.fill', label: 'account', hitPoint: {334.8, 815.0}
+            Other, {{21.0, 791.0}, {360.0, 62.0}}, hitPoint: {201.0, 822.0}
+            Other, {{25.0, 795.0}, {84.2, 54.0}}, hitPoint: {67.1, 822.0}
+             Other, {{25.0, 795.0}, {84.0, 54.0}}, hitPoint: {67.0, 822.0}
+              Other, {{25.0, 795.0}, {84.0, 54.0}}, hitPoint: {67.0, 822.0}
+              Other, {{25.0, 795.0}, {84.0, 54.0}}, hitPoint: {67.0, 822.0}
+               Other, {{25.0, 795.0}, {84.0, 54.0}}, hitPoint: {67.0, 822.0}
+                Other, {{25.0, 795.0}, {84.0, 54.0}}, hitPoint: {67.0, 822.0}
+                 Other, {{25.0, 795.0}, {84.0, 54.0}}, hitPoint: {67.0, 822.0}
+                Other, {{25.0, 795.0}, {84.0, 54.0}}, hitPoint: {67.0, 822.0}
+               Other, {{25.0, 795.0}, {84.0, 54.0}}, hitPoint: {67.0, 822.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+          Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+           Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+            Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+             Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+              Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+            Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+             Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

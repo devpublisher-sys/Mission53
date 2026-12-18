@@ -1,0 +1,191 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.mission53.app
+Application UI orientation: Portrait
+Application, pid: 88276, label: 'Mission 53'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             NavigationBar, {{0.0, 62.0}, {402.0, 106.0}}, identifier: 'Profile & settings', hitPoint: {201.0, 115.0}
+              StaticText, {{16.0, 119.7}, {270.0, 40.7}}, label: 'Profile & settings', hitPoint: {151.0, 140.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 CollectionView, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{-16.0, -1580.0}, {434.0, 2178.3}}, hitPoint: {201.0, 299.2}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 102.0}}, hitPoint: {201.0, 51.0}
+                   Other, {{0.0, 741.0}, {402.0, 133.0}}, hitPoint: {201.0, 807.5}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 741.0}, {402.0, 133.0}}, hitPoint: {201.0, 807.5}
+                  Cell, {{16.0, 168.0}, {370.0, 40.3}}, hitPoint: {201.0, 188.2}
+                   Other, {{16.0, 168.0}, {370.0, 40.3}}, hitPoint: {201.0, 188.2}
+                   Other, {{16.0, 168.0}, {370.0, 40.3}}, hitPoint: {201.0, 188.2}
+                    Other, {{16.0, 168.0}, {370.0, 40.3}}, hitPoint: {201.0, 188.2}
+                     Other, {{16.0, 168.0}, {370.0, 40.3}}, hitPoint: {201.0, 188.2}
+                      StaticText, {{16.0, 168.0}, {370.0, 40.3}}, label: 'Personal profile', hitPoint: {201.0, 188.2}
+                  Cell, {{16.0, 208.3}, {370.0, 52.0}}, hitPoint: {201.0, 234.3}
+                   Other, {{16.0, 208.3}, {370.0, 52.0}}, hitPoint: {201.0, 234.3}
+                    Other, {{16.0, 208.3}, {370.0, 52.0}}, hitPoint: {201.0, 234.3}
+                   Other, {{16.0, 208.3}, {370.0, 52.0}}, hitPoint: {201.0, 234.3}
+                    Other, {{16.0, 208.3}, {370.0, 52.0}}, hitPoint: {201.0, 234.3}
+                     Other, {{16.0, 208.3}, {370.0, 52.0}}, hitPoint: {201.0, 234.3}
+                      Stepper, {{36.0, 218.3}, {330.0, 32.0}}, label: 'Age: 53', value: 53, hitPoint: {201.0, 234.3}
+                       Button, {{272.0, 218.3}, {47.0, 32.0}}, identifier: 'Decrement', label: 'Age: 53, Decrement', value: 53, hitPoint: {295.5, 234.3}
+                       Button, {{319.0, 218.3}, {47.0, 32.0}}, identifier: 'Increment', label: 'Age: 53, Increment', value: 53, hitPoint: {342.5, 234.3}
+                      StaticText, {{36.0, 224.2}, {59.3, 20.3}}, label: 'Age: 53', hitPoint: {65.7, 234.3}
+                  Cell, {{16.0, 260.3}, {370.0, 52.0}}, hitPoint: {201.0, 286.3}
+                   Other, {{16.0, 260.3}, {370.0, 52.0}}, hitPoint: {201.0, 286.3}
+                    Other, {{16.0, 260.3}, {370.0, 52.0}}, hitPoint: {201.0, 286.3}
+                   Other, {{16.0, 260.3}, {370.0, 52.0}}, hitPoint: {201.0, 286.3}
+                    Other, {{16.0, 260.3}, {370.0, 52.0}}, hitPoint: {201.0, 286.3}
+                     Other, {{16.0, 260.3}, {370.0, 52.0}}, hitPoint: {201.0, 286.3}
+                      Switch, {{16.0, 260.3}, {370.0, 52.0}}, label: 'Metric units', value: 0, hitPoint: {201.0, 286.3}
+                       StaticText, {{36.0, 276.2}, {89.7, 20.3}}, label: 'Metric units', hitPoint: {80.8, 286.3}
+                       Switch, {{305.0, 272.3}, {63.0, 28.0}}, value: 0, hitPoint: {336.5, 286.3}
+                  Other, {{36.0, 259.3}, {330.0, 1.0}}, hitPoint: {201.0, 259.8}
+                  Cell, {{16.0, 312.3}, {370.0, 52.0}}, hitPoint: {201.0, 338.3}
+                   Other, {{16.0, 312.3}, {370.0, 52.0}}, hitPoint: {201.0, 338.3}
+                    Other, {{16.0, 312.3}, {370.0, 52.0}}, hitPoint: {201.0, 338.3}
+                   Other, {{16.0, 312.3}, {370.0, 52.0}}, hitPoint: {201.0, 338.3}
+                    Other, {{16.0, 312.3}, {370.0, 52.0}}, hitPoint: {201.0, 338.3}
+                     Other, {{16.0, 312.3}, {370.0, 52.0}}, hitPoint: {201.0, 338.3}
+                      TextField, {{36.0, 327.3}, {330.0, 22.0}}, placeholderValue: 'Height (in)', value: 0, hitPoint: {201.0, 338.3}
+                  Other, {{36.0, 311.3}, {330.0, 1.0}}, hitPoint: {201.0, 311.8}
+                  Cell, {{16.0, 364.3}, {370.0, 52.0}}, hitPoint: {201.0, 390.3}
+                   Other, {{16.0, 364.3}, {370.0, 52.0}}, hitPoint: {201.0, 390.3}
+                    Other, {{16.0, 364.3}, {370.0, 52.0}}, hitPoint: {201.0, 390.3}
+                   Other, {{16.0, 364.3}, {370.0, 52.0}}, hitPoint: {201.0, 390.3}
+                    Other, {{16.0, 364.3}, {370.0, 52.0}}, hitPoint: {201.0, 390.3}
+                     Other, {{16.0, 364.3}, {370.0, 52.0}}, hitPoint: {201.0, 390.3}
+                      TextField, {{36.0, 379.3}, {330.0, 22.0}}, placeholderValue: 'Target weight (lb), optional', value: 0, hitPoint: {201.0, 390.3}
+                  Other, {{36.0, 363.3}, {330.0, 1.0}}, hitPoint: {201.0, 363.8}
+                  Cell, {{16.0, 416.3}, {370.0, 52.0}}, hitPoint: {201.0, 442.3}
+                   Other, {{16.0, 416.3}, {370.0, 52.0}}, hitPoint: {201.0, 442.3}
+                    Other, {{16.0, 416.3}, {370.0, 52.0}}, hitPoint: {201.0, 442.3}
+                   Other, {{16.0, 416.3}, {370.0, 52.0}}, hitPoint: {201.0, 442.3}
+                    Other, {{16.0, 416.3}, {370.0, 52.0}}, hitPoint: {201.0, 442.3}
+                     Other, {{16.0, 416.3}, {370.0, 52.0}}, hitPoint: {201.0, 442.3}
+                      Button, {{36.0, 425.3}, {330.0, 34.3}}, label: 'Experience, Beginner', hitPoint: {201.0, 442.5}
+                       StaticText, {{281.3, 432.3}, {68.3, 20.3}}, label: 'Beginner', hitPoint: {315.5, 442.5}
+                      StaticText, {{36.0, 432.2}, {84.7, 20.3}}, label: 'Experience', hitPoint: {78.3, 442.3}
+                  Other, {{36.0, 415.3}, {330.0, 1.0}}, hitPoint: {201.0, 415.8}
+                  Cell, {{16.0, 468.3}, {370.0, 52.0}}, hitPoint: {201.0, 494.3}
+                   Other, {{16.0, 468.3}, {370.0, 52.0}}, hitPoint: {201.0, 494.3}
+                    Other, {{16.0, 468.3}, {370.0, 52.0}}, hitPoint: {201.0, 494.3}
+                   Other, {{16.0, 468.3}, {370.0, 52.0}}, hitPoint: {201.0, 494.3}
+                    Other, {{16.0, 468.3}, {370.0, 52.0}}, hitPoint: {201.0, 494.3}
+                     Other, {{16.0, 468.3}, {370.0, 52.0}}, hitPoint: {201.0, 494.3}
+                      Stepper, {{36.0, 478.3}, {330.0, 32.0}}, label: 'Preferred minutes: 20', value: 20, hitPoint: {201.0, 494.3}
+                       Button, {{272.0, 478.3}, {47.0, 32.0}}, identifier: 'Decrement', label: 'Preferred minutes: 20, Decrement', value: 20, hitPoint: {295.5, 494.3}
+                       Button, {{319.0, 478.3}, {47.0, 32.0}}, identifier: 'Increment', label: 'Preferred minutes: 20, Increment', value: 20, hitPoint: {342.5, 494.3}
+                      StaticText, {{36.0, 484.2}, {165.3, 20.3}}, label: 'Preferred minutes: 20', hitPoint: {118.7, 494.3}
+                  Other, {{36.0, 467.3}, {330.0, 1.0}}, hitPoint: {201.0, 467.8}
+                  Cell, {{16.0, 520.3}, {370.0, 60.3}}, hitPoint: {201.0, 550.5}
+                   Other, {{16.0, 520.3}, {370.0, 60.3}}, hitPoint: {201.0, 550.5}
+                    Other, {{16.0, 520.3}, {370.0, 60.3}}, hitPoint: {201.0, 550.5}
+                   Other, {{16.0, 520.3}, {370.0, 60.3}}, hitPoint: {201.0, 550.5}
+                    Other, {{16.0, 520.3}, {370.0, 60.3}}, hitPoint: {201.0, 550.5}
+                     Other, {{16.0, 520.3}, {370.0, 60.3}}, hitPoint: {201.0, 550.5}
+                      StaticText, {{16.0, 520.3}, {370.0, 60.3}}, label: 'Time preference is for planning, not a required session length.', hitPoint: {201.0, 550.5}
+                  Other, {{36.0, 519.3}, {330.0, 1.0}}, hitPoint: {201.0, 519.8}
+                  Other, {{-16.0, 598.3}, {434.0, 294.7}}, hitPoint: {201.0, 736.2}
+                  Cell, {{16.0, 598.3}, {370.0, 40.3}}, hitPoint: {201.0, 618.5}
+                   Other, {{16.0, 598.3}, {370.0, 40.3}}, hitPoint: {201.0, 618.5}
+                   Other, {{16.0, 598.3}, {370.0, 40.3}}, hitPoint: {201.0, 618.5}
+                    Other, {{16.0, 598.3}, {370.0, 40.3}}, hitPoint: {201.0, 618.5}
+                     Other, {{16.0, 598.3}, {370.0, 40.3}}, hitPoint: {201.0, 618.5}
+                      StaticText, {{16.0, 598.3}, {370.0, 40.3}}, label: 'Training readiness', hitPoint: {201.0, 618.5}
+                  Cell, {{16.0, 638.3}, {370.0, 72.3}}, hitPoint: {201.0, 674.5}
+                   Other, {{16.0, 638.3}, {370.0, 72.3}}, hitPoint: {201.0, 674.5}
+                    Other, {{16.0, 638.3}, {370.0, 72.3}}, hitPoint: {201.0, 674.5}
+                   Other, {{16.0, 638.3}, {370.0, 72.3}}, hitPoint: {201.0, 674.5}
+                    Other, {{16.0, 638.3}, {370.0, 72.3}}, hitPoint: {201.0, 674.5}
+                     Other, {{16.0, 638.3}, {370.0, 72.3}}, hitPoint: {201.0, 674.5}
+                      Switch, {{16.0, 638.3}, {370.0, 72.3}}, label: 'My clinician has cleared me for this activity', value: 0, hitPoint: {201.0, 674.5}
+                       StaticText, {{36.0, 653.3}, {238.7, 42.3}}, label: 'My clinician has cleared me for this activity', hitPoint: {155.3, 674.5}
+                       Switch, {{305.0, 660.7}, {63.0, 28.0}}, value: 0, hitPoint: {336.5, 674.7}
+                  Cell, {{16.0, 710.7}, {370.0, 60.3}}, hitPoint: {201.0, 740.8}
+                   Other, {{16.0, 710.7}, {370.0, 60.3}}, hitPoint: {201.0, 740.8}
+                    Other, {{16.0, 710.7}, {370.0, 60.3}}, hitPoint: {201.0, 740.8}
+                   Other, {{16.0, 710.7}, {370.0, 60.3}}, hitPoint: {201.0, 740.8}
+                    Other, {{16.0, 710.7}, {370.0, 60.3}}, hitPoint: {201.0, 740.8}
+                     Other, {{16.0, 710.7}, {370.0, 60.3}}, hitPoint: {201.0, 740.8}
+                      StaticText, {{16.0, 710.7}, {370.0, 60.3}}, label: 'This acknowledgment is not medical clearance itself. Follow the restrictions provided by your clinician.', hitPoint: {201.0, 740.8}
+                  Other, {{36.0, 709.7}, {330.0, 1.0}}, hitPoint: {201.0, 710.2}
+                  Cell, {{16.0, 771.3}, {370.0, 52.0}}, hitPoint: {201.0, 797.3}
+                   Other, {{16.0, 771.3}, {370.0, 52.0}}, hitPoint: {201.0, 797.3}
+                    Other, {{16.0, 771.3}, {370.0, 52.0}}, hitPoint: {201.0, 797.3}
+                   Other, {{16.0, 771.3}, {370.0, 52.0}}, hitPoint: {201.0, 797.3}
+                    Other, {{16.0, 771.3}, {370.0, 52.0}}, hitPoint: {201.0, 797.3}
+                     Other, {{16.0, 771.3}, {370.0, 52.0}}, hitPoint: {201.0, 797.3}
+                      TextField, {{36.0, 786.3}, {330.0, 22.0}}, placeholderValue: 'Physical limitations (optional, stored locally)', hitPoint: {201.0, 797.3}
+                       Other, {{36.0, 794.3}, {330.0, 11.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 799.8}
+                        Other, {{39.0, 802.3}, {324.0, 3.0}}, hitPoint: {201.0, 803.8}
+                  Other, {{36.0, 770.3}, {330.0, 1.0}}, hitPoint: {201.0, 770.8}
+                  Cell, {{16.0, 823.3}, {370.0, 52.0}}, hitPoint: {201.0, 848.7}
+                   Other, {{16.0, 823.3}, {370.0, 52.0}}, hitPoint: {201.0, 848.7}
+                    Other, {{16.0, 823.3}, {370.0, 52.0}}, hitPoint: {201.0, 848.7}
+                   Other, {{16.0, 823.3}, {370.0, 52.0}}, hitPoint: {201.0, 848.7}
+                    Other, {{16.0, 823.3}, {370.0, 52.0}}, hitPoint: {201.0, 848.7}
+                     Other, {{16.0, 823.3}, {370.0, 52.0}}, hitPoint: {201.0, 848.7}
+                      Button, {{16.0, 823.3}, {370.0, 52.0}}, label: 'Exclude exercises (0)', hitPoint: {201.0, 848.7}
+                       StaticText, {{36.0, 839.2}, {162.0, 20.3}}, label: 'Exclude exercises (0)', hitPoint: {117.0, 849.3}
+                       Button, {{355.7, 842.3}, {10.3, 14.0}}, hitPoint: {360.8, 849.3}
+                        Image, {{355.7, 842.3}, {10.3, 14.0}}, identifier: 'collapsed', hitPoint: {360.8, 849.3}
+                  Other, {{36.0, 822.3}, {330.0, 1.0}}, hitPoint: {201.0, 822.8}
+                  Other, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 3 pages', value: 0%, hitPoint: {384.0, 453.5}
+                   Other, {{396.0, 781.0}, {3.0, 7.0}}, hitPoint: {397.5, 784.5}
+                  Other, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 3 pages', value: 0%, hitPoint: {384.0, 453.5}
+                   Other, {{396.0, 781.0}, {3.0, 7.0}}, hitPoint: {397.5, 784.5}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          TabBar, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar', hitPoint: {201.0, 832.5}
+           Other, {{21.0, 791.0}, {360.0, 62.0}}, hitPoint: {201.0, 822.0}
+            Other, {{21.0, 791.0}, {84.2, 54.0}}, hitPoint: {63.1, 818.0}
+            Other, {{21.0, 791.0}, {360.0, 62.0}}, hitPoint: {201.0, 822.0}
+             Button, {{25.0, 795.0}, {84.2, 54.0}}, identifier: 'shield', label: 'Mission', hitPoint: {67.1, 822.0}
+              Image, {{54.7, 801.7}, {24.7, 26.7}}, identifier: 'shield.fill', label: 'Shield', hitPoint: {67.0, 815.0}
+             Button, {{89.2, 795.0}, {87.0, 54.0}}, identifier: 'calendar', label: 'Calendar', hitPoint: {132.7, 822.0}
+              Image, {{118.2, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar', hitPoint: {132.7, 814.8}
+             Button, {{156.1, 795.0}, {90.1, 54.0}}, identifier: 'figure.strengthtraining.traditional', label: 'Exercises', hitPoint: {201.2, 822.0}
+              Image, {{184.8, 799.0}, {33.0, 31.7}}, identifier: 'figure.strengthtraining.traditional', label: 'Figure doing traditional strength training', hitPoint: {201.3, 814.8}
+             Button, {{226.3, 795.0}, {86.6, 54.0}}, identifier: 'chart.xyaxis.line', label: 'Progress', hitPoint: {269.5, 822.0}
+              Image, {{254.3, 802.0}, {30.7, 25.7}}, identifier: 'chart.xyaxis.line', label: 'XY axis with a trend line', hitPoint: {269.6, 814.8}
+             Button, {{292.8, 795.0}, {84.2, 54.0}}, identifier: 'person.crop.circle', label: 'Profile', Selected, hitPoint: {334.9, 822.0}
+              Image, {{321.2, 801.3}, {27.3, 27.3}}, identifier: 'person.crop.circle.fill', label: 'account', hitPoint: {334.8, 815.0}
+            Other, {{21.0, 791.0}, {360.0, 62.0}}, hitPoint: {201.0, 822.0}
+            Other, {{292.8, 795.0}, {84.2, 54.0}}, hitPoint: {334.9, 822.0}
+             Other, {{292.8, 795.0}, {84.0, 54.0}}, hitPoint: {334.8, 822.0}
+              Other, {{292.8, 795.0}, {84.0, 54.0}}, hitPoint: {334.8, 822.0}
+              Other, {{292.8, 795.0}, {84.0, 54.0}}, hitPoint: {334.8, 822.0}
+               Other, {{292.8, 795.0}, {84.0, 54.0}}, hitPoint: {334.8, 822.0}
+                Other, {{292.8, 795.0}, {84.0, 54.0}}, hitPoint: {334.8, 822.0}
+                 Other, {{292.8, 795.0}, {84.0, 54.0}}, hitPoint: {334.8, 822.0}
+                Other, {{292.8, 795.0}, {84.0, 54.0}}, hitPoint: {334.8, 822.0}
+               Other, {{292.8, 795.0}, {84.0, 54.0}}, hitPoint: {334.8, 822.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+          Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+           Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+            Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+             Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+              Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+            Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+             Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
